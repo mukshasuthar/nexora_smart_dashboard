@@ -1,0 +1,190 @@
+{
+  "appName": "NEXORA",
+  "goodMorning": "Good morning, {name}",
+  "goodAfternoon": "Good afternoon, {name}",
+  "goodEvening": "Good evening, {name}",
+  "goodNight": "Good night, {name}",
+  "navHome": "Home",
+  "navActivity": "Activity",
+  "navTransport": "Transport",
+  "navWeather": "Weather",
+  "navMusic": "Music",
+  "navProfile": "Profile",
+  "communicationTitle": "Communication",
+  "transportationTitle": "Transportation",
+  "weatherTitle": "Weather",
+  "musicTitle": "Music",
+  "profileTitle": "Profile",
+  "userDetails": "User Details",
+  "editProfile": "Edit",
+  "saveChanges": "Save Changes",
+  "favoriteSongs": "Favorite Songs",
+  "noFavoriteSongs": "No favorite songs yet. Tap the heart icon on Music to add.",
+  "appearanceTheme": "App Theme",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "themeSystem": "System",
+  "languageSection": "Language",
+  "notificationsSection": "Notifications",
+  "notifPriorityEmails": "Priority Emails",
+  "notifPriorityEmailsSub": "Alerts for urgent inbox messages",
+  "notifRideUpdates": "Ride Updates",
+  "notifRideUpdatesSub": "Driver dispatch and arrival ETAs",
+  "notifWeatherAlerts": "Weather Advisories",
+  "notifWeatherAlertsSub": "Severe wind and rain warnings",
+  "notifMusicDigest": "Music & Updates",
+  "notifMusicDigestSub": "Now playing and daily summary",
+  "replayOnboarding": "Replay Onboarding",
+  "recentNotifications": "Recent Notifications",
+  "seeAll": "See all",
+  "firstSetup": "First Setup",
+  "skip": "Skip",
+  "next": "Next",
+  "goDashboard": "Go Dashboard",
+  "featureEmail": "Email",
+  "featureRides": "Rides",
+  "welcomeTitle": "Welcome to NEXORA",
+  "welcomeSubtitle": "Your daily command center. Bring inbox updates, live rides, weather, and music into one calm view.",
+  "cardCommTitle": "Communication & Alerts",
+  "cardCommSub": "Unread mail & priority feed",
+  "cardRideTitle": "Ride-Sharing & Transit",
+  "cardRideSub": "Live ETAs & upcoming trips",
+  "cardWeatherTitle": "Local Weather",
+  "cardWeatherSub": "Forecasts & wind advisories",
+  "cardMusicTitle": "Music & Playback",
+  "cardMusicSub": "Mini player & queue controls",
+  "pickCardsTitle": "Pick Your Daily Cards",
+  "pickCardsSubtitle": "Choose the services you want on your home dashboard. You can add more anytime.",
+  "permLocationTitle": "Location Access",
+  "permLocationSub": "Powers local weather forecasts and accurate ride pickup points.",
+  "permNotifTitle": "Priority Notifications",
+  "permNotifSub": "Surfaces arriving rides, urgent emails, and weather advisories first.",
+  "readyTitle": "Ready When You Are",
+  "readySubtitle": "Your unified smart dashboard is configured and ready for your first morning briefing.",
+  "trackRide": "Track Ride",
+  "rideArriving": "Ride Arriving",
+  "onTime": "On Time",
+  "weatherLabel": "Weather",
+  "tempCloudyShort": "F • Cloudy",
+  "windAdvisory": "Wind Advisory",
+  "inboxLabel": "Inbox",
+  "priorityCountLabel": "{count} Priority",
+  "@priorityCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nowPlaying": "Now Playing",
+  "paused": "Paused",
+  "unreadPrioritySummary": "{unread} unread • {priority} priority",
+  "@unreadPrioritySummary": {
+    "placeholders": {
+      "unread": {
+        "type": "int"
+      },
+      "priority": {
+        "type": "int"
+      }
+    }
+  },
+  "unreadLabel": "Unread",
+  "priorityLabel": "Priority",
+  "alertsLabel": "Alerts",
+  "filterAll": "All",
+  "filterUnreadCount": "Unread ({count})",
+  "@filterUnreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filterTimeline": "Timeline",
+  "inboxMessages": "Inbox Messages",
+  "updatedAgo": "Updated 2m ago",
+  "allCaughtUp": "All caught up! No unread messages.",
+  "activityTimeline": "Activity Timeline",
+  "todayLabel": "Today",
+  "closeLabel": "Close",
+  "liveEta": "Live • ETA {eta}",
+  "@liveEta": {
+    "placeholders": {
+      "eta": {
+        "type": "String"
+      }
+    }
+  },
+  "arrivingIn": "Arriving in {eta}",
+  "@arrivingIn": {
+    "placeholders": {
+      "eta": {
+        "type": "String"
+      }
+    }
+  },
+  "pickupLabel": "PICKUP",
+  "dropoffLabel": "DROPOFF",
+  "upcomingRides": "Upcoming Rides",
+  "scheduledCount": "{count} Scheduled",
+  "@scheduledCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recentTripHistory": "Recent Trip History",
+  "last7Days": "Last 7 days",
+  "callingDriver": "Calling {name}...",
+  "@callingDriver": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openingChatWith": "Opening chat with {name}...",
+  "@openingChatWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "humidityLabel": "Humidity",
+  "windLabel": "Wind",
+  "uvIndexLabel": "UV Index",
+  "hourlyForecast": "Hourly Forecast",
+  "sevenDayForecast": "7-Day Forecast",
+  "nowLabel": "Now",
+  "upNextLabel": "UP NEXT",
+  "nowPlayingTrack": "Now playing {title}",
+  "@nowPlayingTrack": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "fieldName": "Name",
+  "fieldRoleCity": "Role & City",
+  "fieldEmail": "Email",
+  "fieldPhone": "Phone",
+  "changesSaved": "Changes saved",
+  "onlineLabel": "Online",
+  "typeMessageHint": "Type a message...",
+  "quickReplyPickup": "I'm at the pickup point",
+  "quickReplyWait": "Be there in 2 mins",
+  "quickReplyThanks": "Thanks, see you soon!",
+  "driverAutoReply": "Got it! Pulling up outside 450 Mission St shortly.",
+  "replyLabel": "Reply",
+  "moreSettings": "More Settings",
+  "emailReplyReceived": "Received, thanks!",
+  "emailReplyReview": "Will review shortly",
+  "emailReplyDiscuss": "Let's discuss today",
+  "emailAutoReply": "Thanks! Got your message and I'll follow up shortly.",
+  "chatDriverGreeting": "Hi Alex, I'm 4 min away in a Midnight Polestar 2 (8XLR402).",
+  "chatUserReply": "Great, I'm near the main entrance at 450 Mission St."
+}
