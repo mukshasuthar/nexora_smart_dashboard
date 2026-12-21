@@ -36,7 +36,7 @@ class AppSwitchTile extends StatelessWidget {
       leadingIconColor: scheme.primary,
       showDivider: showDivider,
       trailing: Transform.rotate(
-        angle: 180,
+        angle: 87.4,
         child: SizedBox(
           width: 44,
           height: 24,
@@ -55,8 +55,7 @@ class AppSwitchTile extends StatelessWidget {
               ),
               child: AnimatedAlign(
                 duration: const Duration(milliseconds: 200),
-                alignment:
-                    value ? Alignment.centerRight : Alignment.centerLeft,
+                alignment: value ? Alignment.centerRight : Alignment.centerLeft,
                 child: AppContainer(
                   width: 18,
                   height: 18,
